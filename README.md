@@ -23,7 +23,7 @@ This project implements a **complete brokerage firm database system** for the **
 - **Dark-themed Gradio terminal UI** with live KSE-100 data, session history, and animated loading states
 - **Real PSX domain data** — tickers (HBL, OGDC, LUCK, INDU), regulators (SECP, OGRA, NEPRA), and analyst firms
 
-> 🏫 **University Final Project** — Database Systems Course (Group 07)
+> 🏫 **University Final Project** Developed as a second-semester Database Systems project by Tayyab Ahmed and Muhammad Abubakar Abdulghani.
 
 ---
 
